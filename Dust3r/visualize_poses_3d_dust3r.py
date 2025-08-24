@@ -175,7 +175,7 @@ def visualize_poses_comparison():
         print(f"  Posizioni max: {tr_positions.max(axis=0)}")
         print(f"  Centro scena Est Rel: {tr_positions.mean(axis=0)}")
 
-    print(f"\n✅ Visualizzazione salvata come 'poses_comparison_3d.png'")
+    print(f"\n✅ Visualizzazione salvata come 'poses_comparison_3d_dust3r.png'")
 
 if __name__ == "__main__":
     print("=== VISUALIZZAZIONE POSE 3D ===\n")
